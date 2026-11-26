@@ -1,0 +1,9 @@
+{
+  "name": "resenha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chat, voz, vídeo e compartilhamento de tela com a galera",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

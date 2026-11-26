@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Resenha</title>
+<meta name="theme-color" content="#0e1015">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Resenha">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="rail" aria-label="Servidores"></nav>
+  <aside id="side">
+    <header id="srvHead"></header>
+    <div id="chanList"></div>
+    <div id="voiceDock"></div>
+    <div id="userPanel"></div>
+  </aside>
+  <main id="main">
+    <header id="chHead"></header>
+    <section id="stage" hidden></section>
+    <div id="msgs" aria-live="polite"></div>
+    <div id="typing"></div>
+    <div id="cmdMenu" hidden></div>
+    <form id="composer" autocomplete="off">
+      <button type="button" id="btnImg" class="ibtn" title="Enviar imagem"></button>
+      <input type="file" id="fileIn" accept="image/*" hidden>
+      <textarea id="input" rows="1" placeholder="Mensagem" maxlength="2000"></textarea>
+      <button type="button" id="btnEmoji" class="ibtn" title="Emojis"></button>
+      <button type="submit" id="btnSend" class="ibtn accent" title="Enviar"></button>
+    </form>
+    <div id="emojiPop" hidden></div>
+  </main>
+  <aside id="members"></aside>
+</div>
+<div id="scrim" hidden></div>
+<div id="modal" hidden></div>
+<div id="toasts"></div>
+<div id="audioSink" hidden></div>
+<div id="onboard">
+  <form id="onForm">
+    <div class="logo">R</div>
+    <h1>Resenha</h1>
+    <p>Chame a galera, entre numa call e compartilhe a tela.</p>
+    <label for="onName">Como você quer ser chamado?</label>
+    <input id="onName" maxlength="20" required placeholder="Seu apelido" autocomplete="nickname">
+    <button class="btn accent" type="submit">Entrar</button>
+  </form>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
